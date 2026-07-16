@@ -1,3 +1,4 @@
+#hostprobe public utils
 def mebibyte(mbval):
     """value, represented in mebibytes, that is converted into its binary byte representation as an integer \n
     ```

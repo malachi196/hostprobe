@@ -1,3 +1,4 @@
+#hostprobe constants
 import psutil
 import os
 from .utils import mebibyte

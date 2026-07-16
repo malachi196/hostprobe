@@ -1,3 +1,4 @@
+#hostprobe exceptions
 class InvalidIp(ValueError):
     "An invalid ipaddr was given"
 

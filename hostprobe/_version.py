@@ -1,1 +1,2 @@
-version="1.0.0"
+#hostprobe semantic version
+version="1.1.0"
